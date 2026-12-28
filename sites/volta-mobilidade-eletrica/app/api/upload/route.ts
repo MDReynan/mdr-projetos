@@ -1,0 +1,3 @@
+import {env} from 'cloudflare:workers';
+import {getChatGPTUser} from '../../chatgpt-auth';
+export async function POST(req:Request){if(!await getChatGPTUser())return new Response('Não autorizado',{status:401});if(req.headers.get('origin')!==new URL(req.url).origin)return new Response('Forbidden',{status:403});const f=(await req.formData()).get('file');if(!(f instanceof File)||!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>5*1024*1024)return Response.json({error:'Use JPG, PNG ou WebP de até 5 MB.'},{status:400});const key=crypto.randomUUID();await env.BUCKET!.put(key,await f.arrayBuffer(),{httpMetadata:{contentType:f.type}});return Response.json({url:'/api/media/'+key});}

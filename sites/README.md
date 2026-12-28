@@ -25,7 +25,7 @@ Os arquivos grandes são divididos em partes. Para reconstruir o ZIP, concatene 
 - [Lado Fit | Espaço de Vida Saudável](https://lado-fit-vila-garrido.orangelute1.chatgpt.site) — `lado-fit-vila-garrido`
 - [MDR Móveis | Demonstração](https://mdr-moveis-demo.orangelute1.chatgpt.site) — `mdr-moveis-demo`
 - [SUPREMA PCR Esquadrias](https://supremapcr.com.br) — `suprema-pcr-esquadrias`
-- [VOLTA — Mobilidade elétrica](https://volta-mobilidade-eletrica.orangelute1.chatgpt.site) — `volta-mobilidade-eletrica`
+- [VOLTA — Mobilidade elétrica · código completo e demonstração local](volta-mobilidade-eletrica/) — `volta-mobilidade-eletrica`
 - [MDR Multimarcas](https://gr-multimarcas-urban.orangelute1.chatgpt.site) — `gr-multimarcas-urban`
 - [Casa do Pai · É tempo de avançar!](https://comunidade-viva-igreja.orangelute1.chatgpt.site) — `comunidade-viva-igreja`
 - [Uai Trem Bão — Comida mineira de verdade](https://uai-trem-bao-restaurante.orangelute1.chatgpt.site) — `uai-trem-bao-restaurante`
